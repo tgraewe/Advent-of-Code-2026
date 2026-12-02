@@ -1,5 +1,5 @@
 """
-Part 1
+--- Part One ---
 https://www.geeksforgeeks.org/python/python-most_common-function/
 https://www.geeksforgeeks.org/python/how-to-read-text-file-into-list-in-python/
 https://stackoverflow.com/questions/70979109/multiply-a-list-of-tuples-by-a-constant
@@ -19,7 +19,7 @@ output = math.prod(t[0] for t in res)
 print('\noutput:', output)
 
 """
-Part 2
+--- Part Two ---
 https://docs.python.org/3/library/collections.html
 """
 
